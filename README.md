@@ -32,7 +32,7 @@ For dd, run `lsblk` and find your media's partition. The most useful hint is the
 ### Booting into it
 Press Esc+Refresh+Power on your Chromebook. Then, press Ctrl+D+Enter. Your system will restart into "OS verification is OFF," "You are in developer mode," or "Continue returning to secure mode."
 
-Press Esc+Refresh+Power again, then plug in your media. If your screen does not immediately turn black, your device is likely unable to boot into shims signed with leaked keys, or it is an issue with Shiba's compiler itself.
+Press Esc+Refresh+Power again, then plug in your media. If your screen does not immediately turn black, your device is likely unable to boot into shims (signed with leaked keys), or it is an issue with Shiba's compiler itself.
 
 ## Restrictions on enrolled devices
 
