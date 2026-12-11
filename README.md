@@ -28,3 +28,12 @@ You may use the Device Recovery Utility or `dd`.
 For the Device Recovery Utility, install Google Chrome or Chromium, then install the Device Recovery Utility extension. Click its icon in the extensions toolbar and a menu will show up. Click the gear, then "Use local image" (TODO: finish this)
 
 For dd, run `lsblk` and find your media's partition. The most useful hint is the storage of the partition. Lastly, run `sudo dd if={board}.bin of=/dev/${partition} bs=4M status=progress`, where `{board}` is your device's board and `partition` is the name of your media's partition (usually starts with "sd").
+
+### Booting into it
+Press Esc+Refresh+Power on your Chromebook. Then, press Ctrl+D+Enter. Your system will restart into "OS verification is OFF," "You are in developer mode," or "Continue returning to secure mode."
+
+Press Esc+Refresh+Power again, then plug in your media. If your screen does not immediately turn black, your device is likely unable to boot into shims signed with leaked keys, or it is an issue with Shiba's compiler itself.
+
+## Restrictions on enrolled devices
+
+Shims are able to do almost anything on enrolled devices, except write to the TPM spaces 0x1007, 0x1008, and 0x100A, and open the CCD.
