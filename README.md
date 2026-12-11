@@ -10,9 +10,8 @@ You must find your Chromebook's board. This can be done by pressing Esc+Refresh+
 | ----- | ----- |
 | Older firmware | Newer firmware |
 
-After you find your model, look it up on [cros.tech](https://cros.tech) and find the board.
-
-<img src="/assets/crostech.png" width="200">
+After you find your model, look it up on [cros.tech](https://cros.tech) and find the board:
+<img src="/assets/crostech.png" width="400">
 
 ### Setting up Shiba
 (Note that this project is a work in progress and this was written in preparation)
@@ -28,4 +27,4 @@ You may use the Device Recovery Utility or `dd`.
 
 For the Device Recovery Utility, install Google Chrome or Chromium, then install the Device Recovery Utility extension. Click its icon in the extensions toolbar and a menu will show up. Click the gear, then "Use local image" (TODO: finish this)
 
-For dd, run `lsblk` and find your media's partition. The most useful hint is the storage of the partition. Next, run `sudo dd if={board}.bin of=/dev/${partition} bs=4M status=progress`, where `{board}` is your device's board and `partition` is the name of your media's partition (usually starts with "sd").
+For dd, run `lsblk` and find your media's partition. The most useful hint is the storage of the partition. Lastly, run `sudo dd if={board}.bin of=/dev/${partition} bs=4M status=progress`, where `{board}` is your device's board and `partition` is the name of your media's partition (usually starts with "sd").
